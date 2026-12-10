@@ -12,7 +12,7 @@ private:
     string nextCalibration;
 
 public:
-    // Default Constructor
+    
     Equipment() {
         id = 0;
         name = "Not Assigned";
@@ -21,7 +21,7 @@ public:
         nextCalibration = "N/A";
     }
 
-    // Parameterized Constructor
+   
     Equipment(int i, string n, string d,
               string last, string next) {
 
