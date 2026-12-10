@@ -1,4 +1,4 @@
-HOSPITAL EQUIPMENT CALIBRATION SCHEDULER
+hospital equipment calibration scheduler
 Project Overview
 The Hospital Equipment Calibration Scheduler is a console-based C++ project designed to store and display calibration schedules for hospital equipment.
 It is an educational prototype demonstrating four core C++ concepts:
